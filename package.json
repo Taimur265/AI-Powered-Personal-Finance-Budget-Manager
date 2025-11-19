@@ -1,0 +1,46 @@
+{
+  "name": "ai-finance-budget-manager",
+  "version": "1.0.0",
+  "description": "AI-Powered Personal Finance & Budget Manager for Pakistani Market",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "npm start --prefix client",
+    "build": "npm run build --prefix client",
+    "db:migrate": "npx prisma migrate dev",
+    "db:generate": "npx prisma generate",
+    "db:seed": "node server/prisma/seed.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "finance",
+    "budget",
+    "pakistan",
+    "ai",
+    "expense-tracker"
+  ],
+  "author": "AI Finance Team",
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/client": "^5.6.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "date-fns": "^2.30.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^4.20.1",
+    "pdf-lib": "^1.17.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1",
+    "prisma": "^5.6.0"
+  }
+}
